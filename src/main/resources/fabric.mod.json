@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "mcgbb",
+  "version": "${version}",
+  "name": "Minecraft Go Bye Bye",
+  "description": "Ever wanted your minecraft server to not die? Well here is the solution! Limit the times at which people can play, prolonging the life and interest of your server!",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/mcgbb/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-datagen": [
+      "app.funkychicken.mcgbb.client.McgbbModDataGenerator"
+    ],
+    "main": [
+      "app.funkychicken.mcgbb.McgbbMod"
+    ]
+  },
+  "mixins": [
+    "mcgbb.mixins.json",
+    {
+      "config": "mcgbb.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
